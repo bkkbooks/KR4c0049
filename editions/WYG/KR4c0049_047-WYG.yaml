@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4c0049/WYG/v1/juan/47
+seq: 47
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 增廣註釋音辯唐柳先生集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 08:14:58.707396'
+  source:
+    repository: kanripo
+    path: KR4c0049/KR4c0049_047.txt
+hash: sha256:211ff8445b72c12985860090b662a1dfb4cf1e233fac63b3ce18ed85c7e191d8

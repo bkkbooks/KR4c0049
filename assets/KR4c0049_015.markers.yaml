@@ -721,6 +721,7 @@ markers:
   - {type: punctuation, offset: 1448, content: (, id: KR4c0049_krp_015-bkkpn235}
   - {type: 'kr:non-cjk', offset: 1448, content: '[', id: KR4c0049_krp_015-bkkkrnonc7}
   - {type: variant, offset: 1448, length: 4, content: 騣凶鬯匕, SBCK: 􅎸}
+  - {type: 'voice:problem', offset: 1448, length: 2, id: KR4c0049_bkk_015-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 1448, got ''('' at offset 1450'}
   - {type: 'kr:non-cjk', offset: 1449, content: '-', id: KR4c0049_krp_015-bkkkrnonc8}
   - {type: variant, offset: 1449, length: 3, content: 凶鬯匕, WYG: ''}
   - {type: 'kr:non-cjk', offset: 1450, content: +, id: KR4c0049_krp_015-bkkkrnonc9}
@@ -2922,4 +2923,4 @@ markers:
 
       ', id: KR4c0049_krp_015-bkkkrnewl271}
   back: []
-hash: sha256:e037fe0e3c62572b02edc25a11af12c587c844c977a7a544225831b746542883
+hash: sha256:6915bba06a516eee01f8a159a31947b8e1569307936784aab693f0db44b5914a
